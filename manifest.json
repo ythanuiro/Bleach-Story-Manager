@@ -1,0 +1,11 @@
+{
+  "display_name": "Bleach Story Manager",
+  "loading_order": 176,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "OpenAI",
+  "version": "1.0.0",
+  "homePage": "",
+  "auto_update": false
+}
